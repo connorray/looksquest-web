@@ -1,0 +1,4 @@
+{
+  "*.{js,jsx,ts,tsx,mjs,cjs}": ["oxlint --fix", "oxfmt"],
+  "*.{json,md,css,yml,yaml}": ["oxfmt"]
+}
